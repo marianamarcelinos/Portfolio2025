@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="shortcut icon" href="imagens/casa (1).png" type="image/x-icon">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="StyleContatos.css">
+
+    <title>Currículo</title>
+</head>
+
+<body>
+    <header id="menu">
+        <img class="logo" src="imagens/foto mari.png">
+        <h1>Portfólio e Currículo</h1>
+        <h2>Mariana Marcelino de Santana </h2>
+
+        <nav>
+            <a class="link1" href="index.html"> Currículo </a>
+            <a class="link1" href="portfolio.html"> Portfólio </a>
+            <a class="link1" href="contatos.html"> Contatos </a>
+        </nav>
+    </header>
+
+    <div class="info01">
+        <h3> <p> Informações Pessoais </p> </h3>
+        Av.Parada Pinto, 737, apto 171 bloco A, São Paulo (11)95734-3551, marianamarcelino1201@gmail.com, Brasileira,
+        Solteira
+    </div>
+
+    <main>
+
+     <form action="mailto:marianamarcelino1201@gmail.com" method="get"> 
+
+     <fieldset>
+        <legend> Identificação do usuário </legend>
+                
+<p>
+    <label for="name"> Nome: </label>
+    <input type="text" name="Nome" id="cnome" size="50" maxlength="45" placeholder="Digite aqui seu nome completo" required autocomplete="on">
+</p>
+
+<p>
+   <label for="password"> Senha: </label>
+   <input type="password" name="Senha" id="csenha" size="12" maxlength="8" placeholder="Digite uma senha"> 
+</p>
+
+<p>
+    <label for="text"> E-mail:</label>
+    <input type="e-mail" name="e-mail" id="cemail" size="50" maxlength="60" placeholder="Digite seu e-mail" required>
+</p>
+
+<fieldset>
+  <legend> Sexo </legend>
+  
+<p>
+    <input type="radio" name="Sexo" id="cmasc"> 
+    <label for=""> Masculino </label>
+</p>
+
+<p>
+    <input type="radio" name="sexo" id="cfem" checked>
+    <label for=""> Feminino </label>
+</p> 
+
+<p>
+    <input type="radio" name="sexo" id="coutro"> 
+    <label for=""> Outro </label>
+</p>  
+</fieldset>  
+
+
+<p>
+    <label for=""> Data de nascimento: </label>
+    <input type="date" name="nascimento" id="cnasc">
+</p>  
+
+</fieldset>
+
+<fieldset>
+    <legend> Endereço do usuário </legend>
+
+<p>    
+    <label for="adress"> Logradouro: </label>
+    <input type="text" name="Endereço" id="cendereço" size="50" maxlength="60" placeholder="Rua. Av. Trv." required autocomplete="on">
+</p>
+
+<p>
+    <label for=""> Número: </label>
+    <input type="number" name="number" id="cnum" size="10" min="0" max="9999" value="1" step="1">
+</p>
+
+<p>
+    <label for=""> Estado </label>
+    <select name="estado" id="cestado">
+       <option value="AC">Acre</option>
+       <option value="AL">Alagoas</option>
+       <option value="AP">Amapá</option>
+       <option value="AM">Amazonas</option>
+       <option value="BA">Bahia</option>
+       <option value="CE">Ceará</option>
+       <option value="DF">Distrito Federal</option>
+       <option value="ES">Espírito Santo</option>
+       <option value="GO">Goiás</option>
+       <option value="MA">Maranhão</option>
+       <option value="MT">Mato Grosso</option>
+       <option value="MS">Mato Grosso do Sul</option>
+       <option value="MG">Minas Gerais</option>
+       <option value="PA">Pará</option>
+       <option value="PB">Paraíba</option>
+       <option value="PR">Paraná</option>
+       <option value="PE">Pernambuco</option>
+       <option value="PI">Piauí</option>
+       <option value="RJ">Rio de Janeiro</option>
+       <option value="RN">Rio Grande do Norte</option>
+       <option value="RS">Rio Grande do Sul</option>
+       <option value="RO">Rondônia</option>
+       <option value="RR">Roraima</option>
+       <option value="SC">Santa Catarina</option>
+       <option value="SP">São Paulo</option>
+       <option value="SE">Sergipe</option>
+       <option value="TO">Tocantins</option>
+       <option value="EX">Estrangeiro</option>
+     </select>
+</p>    
+
+<p>
+    <label for=""> Cidade: </label>
+    <input type="text" name="cidade" id="ccid" size="25" maxlength="25" placeholder="Digite sua cidade">
+</p>
+
+</fieldset>
+
+<fieldset id="mensagem"> 
+
+ <p>
+  <legend> Mensagem do usuário </legend>
+ </p>
+
+<label for=""> Mensagem:</label> 
+
+<p>
+ <textarea name="msg" id="msg" cols="50" rows="10" placeholder="Digite aqui sua mensagem" maxlength="1000"> 
+ </textarea>    
+</p>
+
+ </fieldset>
+
+ <input type="button" value="Enviar" class="btn" name="Enviar">
+ <input type="reset" value="Limpar" class="btn" name="Limpar">
+
+  </form>
+    </main>
+
+    <footer>
+        <br>
+        <br>
+        <h4> Portfólio©️2025, designer Mariana Marcelino de Santana</h4>
+    </footer>
+
+</body>
+
+</html>
